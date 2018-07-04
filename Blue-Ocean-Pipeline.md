@@ -1,0 +1,8 @@
+## Creating Pipeline
+
+### Pipeline Repository Setup Steps
+1. Create a Personal access token that gives blue ocean access to your repositories (_token is only used once unless it is deleted/removed or your Jenkins was uninstalled_).
+2. Select the Repo your want to test (_Make sure that the repo you are testing doesn't have an existing Jenkinsfile in it_).
+3. Click the Agent drop down and select docker.
+4. In the **_Image *_** field add in `shaeenk/docker`.
+5. Add in the step you need that will be running you test script
